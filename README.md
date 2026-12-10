@@ -1,6 +1,6 @@
 # Vibe 2MC
 
-An unofficial, open-source Windows configuration utility for the **AJAZZ AJ139 V2 MC** wireless mouse. No browser, account or Internet connection is needed for normal use.
+An unofficial, open-source Windows configuration utility for the **AJAZZ AJ139 V2 MC** wireless mouse. No browser, account or Internet connection is needed for normal use. Fully written by ChatGPT. Yes, even this README. Tested, debugged, and developed under human supervision on real hardware.
 
 [Русский README](README_RU.md) · [Release and build instructions](docs/RELEASE.md) · [Third-party notices](THIRD_PARTY.md)
 
