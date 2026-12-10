@@ -1,0 +1,19 @@
+Vibe 2MC 0.4.3 — AJAZZ AJ139 V2 MC
+
+Version 0.4.3 removes the native Qt tab-bar base line while keeping the purple selected-tab underline. Device settings are unchanged.
+
+Version 0.4.2 adds a transparent mouse photo to the left of the title, model and connection status. Device settings are unchanged.
+
+Extract the full archive, exit the previous version from the tray, close the official web driver, and run run.bat. Python is required. The first launch installs dependencies. Windows, USB and 2.4 GHz receiver are supported. Existing local data and preferences are retained.
+
+Settings: choose Russian or English, then fully exit and restart the app. Battery polling interval (3–30 seconds), low-battery notifications, tray behavior, Windows startup, lighting animation and diagnostics visibility are configurable. Diagnostics are hidden by default; local logs remain available.
+
+Sensor: edit DPI with the pencil, confirm with Enter or the check button, cancel with Esc. Stage count is read from the mouse and cannot be changed in the UI; profiles with a different stage count are rejected. The wheel scrolls open lists without changing closed fields or tabs. The sleep timer uses whole minutes (1–60); seconds and hours are display units. Sub-minute hardware timing is not established. Move to Wake is no longer exposed.
+
+Buttons: standard assignments are not a full factory reset. Left click must remain assigned to at least one button. Only nonempty local macro slots appear in assignment menus; a stored hardware binding remains visible even if absent locally. The library loads automatically. The editor still has 32 slots.
+
+Macros: hardware memory readback is unavailable. Uploading the local library can overwrite existing macros; confirmation and write acknowledgements are retained. To import the official driver's library, export copy(localStorage.getItem('mouse_macro')) from its browser console and save it to a JSON/TXT file. Use Import AJAZZ in the app. Macros run on the mouse. Macro source commands remain PRESS, RELEASE, TAP and WAIT regardless of UI language.
+
+Lighting: seven procedural previews; the mouse is changed only on Apply. Profiles /1, /2 and /3 remain readable. Old wake fields are ignored by the UI. Multiple modified sections are saved sequentially, not atomically. Backups and logs are stored in %LOCALAPPDATA%\Vibe2MC.
+
+Offline tests: python -m unittest -v. Physical testing of new changes is still required. This is an unofficial utility.

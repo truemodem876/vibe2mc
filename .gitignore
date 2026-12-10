@@ -1,0 +1,13 @@
+.venv/
+.venv-build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+release/
+*.log
+*.hex
+*.swnand
+instance.lock
+.env

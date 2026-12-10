@@ -1,0 +1,29 @@
+name: Windows release build
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v1.0.0']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Locate Inno Setup
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (!(Test-Path $iscc)) { choco install innosetup -y --no-progress; if ($LASTEXITCODE -ne 0) { throw 'Inno Setup installation failed' } }
+      - name: Build and test
+        shell: powershell
+        run: .\build-windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Vibe2MC-1.0.0-Windows-x64
+          path: release/*
+          if-no-files-found: error
